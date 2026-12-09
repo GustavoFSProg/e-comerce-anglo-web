@@ -1,0 +1,77 @@
+
+:root{
+  --primary-color: #f80;
+  --secondary-color: #00498d;
+  --dark-primary-color: #e07800;
+  --dark-secondary-color: #00315f;
+  --light-color: #e9e9e9;
+  --dark-color: #2c2c2c;
+}
+
+
+a {
+  text-decoration: none;
+  color: unset;
+}
+
+header {
+  background-color: var(--primary-color);
+}
+
+header .inner-content{
+  max-width: 1600px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 2fr);
+  gap: 4rem;
+  align-items: center;
+  padding: 4rem
+}
+
+header .left-side{
+  color: #ffff;
+}
+
+header .left-side h2 {
+  font-size: 2.5rem;
+}
+
+
+header .left-side p {
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+.see-more-btn{
+  background-color: var(--primary-color);
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s;
+  display: flex;
+  max-width: 130px;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.see-more-btn:hover{
+  background-color: var(--dark-color);
+  max-width: 200px;
+
+}
+
+header .right-side img {
+  width: 50%;
+}
+
+@media screen and(max-width: 920px){
+  header .inner-content{
+    gap: 2rem;
+    padding: 1.5rem;
+    padding-top: 3rem;
+  }
+
+  header .left-side{
+    font-size: 1.8rem;
+  }
+}
