@@ -64,7 +64,7 @@ header .right-side img {
   width: 50%;
 }
 
-@media screen and(max-width: 920px){
+@media (max-width: 920px){
   header .inner-content{
     gap: 2rem;
     padding: 1.5rem;
@@ -74,4 +74,9 @@ header .right-side img {
   header .left-side{
     font-size: 1.8rem;
   }
+
+
+header .right-side img {
+  width: 100%;
+}
 }
