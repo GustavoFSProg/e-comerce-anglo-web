@@ -17,7 +17,8 @@
     "@fortawesome/react-fontawesome": "^3.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7"
+    "react-router-dom": "^7.18.7",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

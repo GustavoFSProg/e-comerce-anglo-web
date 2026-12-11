@@ -61,7 +61,9 @@ header .left-side p {
 }
 
 header .right-side img {
-  width: 50%;
+  width: 52%;
+  /* background: green; */
+  margin-left: 5rem;
 }
 
 @media (max-width: 920px){

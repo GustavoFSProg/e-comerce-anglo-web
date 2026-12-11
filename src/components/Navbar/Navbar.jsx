@@ -9,16 +9,23 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 
 import "./Navbar.css";
+import styled from "styled-components";
+
+const MenuBurguer = styled.div`
+  display: none;
+
+  @media screen and (max-width: 968px) {
+    display: flex;
+    margin-left: 7px;
+  }
+`;
 
 function Navbar() {
   return (
     <>
       <div className="app">
         <div className="nav">
-          <h1
-            style={{ fontSize: "31px", marginLeft: "50px", marginTop: "5px" }}
-            className="logo"
-          >
+          <h1 className="logo">
             <span style={{ color: "orange" }}>ROCK</span>
             <span>STORE</span>
           </h1>
@@ -31,26 +38,11 @@ function Navbar() {
               <Link to="/conta">Conta</Link>
             </div>
             <div className="navs-icon-container">
-              <div
-                style={{
-                  width: "500px",
-                  alignItems: "center",
-                  display: "flex",
-                }}
-                className="search-input-container"
-              >
+              <div className="search-input-container">
                 <input
-                  style={{
-                    borderRadius: "5px",
-                    height: "25px",
-                    width: "250px",
-                    padding: "15px",
-                    border: "none",
-                    borderBottom: "1px solid #ccc",
-                    marginLeft: "200px",
-                  }}
                   placeholder="Pesquisar"
                   type="search"
+                  className="search-input"
                 />
                 <FontAwesomeIcon
                   style={{ marginLeft: "-30px", cursor: "pointer" }}
@@ -60,46 +52,39 @@ function Navbar() {
                   icon={faSearch}
                 />
               </div>
-              <button
-                style={{ background: "none", border: "none", width: "80px" }}
-                className="shoping-cart"
-              >
-                {" "}
-                <FontAwesomeIcon
-                  icon={faShoppingCart}
-                  style={{ fontSize: "30px" }}
-                />
-                <div
-                  style={{
-                    display: "flex",
-                    fontSize: "14px",
-                    borderRadius: "100%",
-                    backgroundColor: "red",
-                    color: "white",
-                    padding: "2px 6px",
-                    height: "21px",
-                    alingItens: "center",
-                    justifyContent: "center",
-                    width: "21px",
-                    marginTop: "-10px",
-                    marginLeft: "10px",
-                    zIndex: "1",
-                  }}
+              <div className="search-container-all">
+                <button
+                  style={{ background: "none", border: "none", width: "80px" }}
+                  className="shoping-cart"
                 >
-                  <span style={{ fontWeight: "bold" }}>0</span>
-                </div>
-                <div className="products-count"></div>
-              </button>
-              <button
-                style={{
-                  background: "none",
-                  marginLeft: "-22px",
-                  border: "none",
-                }}
-                className="menu-button"
-              >
-                <FontAwesomeIcon icon={faBars} style={{ fontSize: "23px" }} />
-              </button>
+                  <div className="shopping-cart-container">
+                    {" "}
+                    <FontAwesomeIcon
+                      icon={faShoppingCart}
+                      className="shopping-cart-icon"
+                    />
+                    <div className="products-count">
+                      <span style={{ fontWeight: "bold" }}>0</span>
+                    </div>
+                    {/* <div className="products-count"></div> */}
+                  </div>
+                </button>
+                <MenuBurguer>
+                  <button
+                    style={{
+                      background: "none",
+                      // marginLeft: "-122px",
+                      border: "none",
+                    }}
+                    className="menu-button"
+                  >
+                    <FontAwesomeIcon
+                      icon={faBars}
+                      style={{ fontSize: "23px" }}
+                    />
+                  </button>
+                </MenuBurguer>
+              </div>
             </div>
           </div>
         </div>
