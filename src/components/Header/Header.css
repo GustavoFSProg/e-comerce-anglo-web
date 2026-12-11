@@ -18,6 +18,10 @@ header {
   background-color: var(--primary-color);
 }
 
+.container{
+  display: none;
+}
+
 header .inner-content{
   max-width: 1600px;
   margin-inline: auto;
@@ -80,5 +84,27 @@ header .right-side img {
 
 header .right-side img {
   width: 100%;
+}
+
+.see-more-btn{
+  font-size: 18px;
+  width: 100%;
+}
+header{
+  display: none;
+
+}
+
+.container{
+  display: flex;
+  width: 80vw;
+  height: 100vh;
+  align-items: center;
+  margin-top: 200px;
+  /* justify-content: center; */
+  color: Black ;
+  flex-direction: column;
+  margin-left: 42px;
+
 }
 }

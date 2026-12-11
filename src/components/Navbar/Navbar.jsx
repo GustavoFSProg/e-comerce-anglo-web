@@ -1,6 +1,6 @@
 // import "./App.css";
 
-import { Link } from "react-router-dom";
+// import { Link } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faBars,
@@ -10,6 +10,8 @@ import {
 
 import "./Navbar.css";
 import styled from "styled-components";
+import { useState } from "react";
+// import MenuMobile from "../MenuMobile";
 
 const MenuBurguer = styled.div`
   display: none;
@@ -20,7 +22,33 @@ const MenuBurguer = styled.div`
   }
 `;
 
+const Container = styled.div`
+  display: flex;
+  width: auto;
+  height: 180px;
+  background-color: green;
+  position: absolute;
+  margin-top: 140px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 9999;
+  color: white;
+  padding-right: 35px;
+  padding-left: 15px;
+  border-radius: 7px;
+  margin-left: 10px;
+
+  /* 
+  @media screen and (max-width: 968px) {
+    display: flex;
+    margin-left: 7px;
+  } */
+`;
+
 function Navbar() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
   return (
     <>
       <div className="app">
@@ -31,11 +59,12 @@ function Navbar() {
           </h1>
           <div className="inner-content">
             <div className="ul">
-              <Link to="/home">Home</Link>
-              <Link to="/produtos">Produtos</Link>
-              <Link to="/sobre">Sobre</Link>
-              <Link to="/contacts">Contatos</Link>
-              <Link to="/conta">Conta</Link>
+              <span onClick={() => alert("Clicou em Home!")}>Home</span>
+
+              <span onClick={() => alert("Clicou em Produtos!")}>Produtos</span>
+              <span onClick={() => alert("Clicou em Sobre!")}>Sobre</span>
+              <span onClick={() => alert("Clicou em Contatos!")}>Contatos</span>
+              <span onClick={() => alert("Clicou em Conta!")}>Conta</span>
             </div>
             <div className="navs-icon-container">
               <div className="search-input-container">
@@ -75,19 +104,71 @@ function Navbar() {
                       background: "none",
                       // marginLeft: "-122px",
                       border: "none",
+                      cursor: "pointer",
                     }}
+                    onClick={() => setIsMenuOpen(!isMenuOpen)}
+                    type="button"
                     className="menu-button"
                   >
                     <FontAwesomeIcon
                       icon={faBars}
                       style={{ fontSize: "23px" }}
+                      // onMouseLeave={() => setIsMenuOpen(false)}
                     />
                   </button>
                 </MenuBurguer>
+
+                {/* <MenuMobile /> */}
               </div>
             </div>
           </div>
         </div>
+        {isMenuOpen ? (
+          <>
+            <div
+              style={{
+                display: "flex",
+                width: "100%",
+                justifyContent: "flex-end",
+                paddingRight: "10px",
+                marginTop: "-10px",
+              }}
+            >
+              <Container>
+                <div
+                  style={{
+                    display: "flex",
+                    flexDirection: "column",
+                    // alignItems: "center",
+                    justifyContent: "space-between",
+                    height: "135px",
+                    fontSize: "17px",
+                    fontWeight: "bold",
+                    marginTop: "15px",
+                  }}
+                >
+                  {/* <p onClick={() => alert("Clicou em Home!")}>Inicio</p> */}
+
+                  <span
+                    style={{ cursor: "pointer" }}
+                    onClick={() => alert("Clicou em Home!")}
+                  >
+                    Home
+                  </span>
+
+                  <span onClick={() => alert("Clicou em Produtos!")}>
+                    Produtos
+                  </span>
+                  <span onClick={() => alert("Clicou em Sobre!")}>Sobre</span>
+                  <span onClick={() => alert("Clicou em Contatos!")}>
+                    Contatos
+                  </span>
+                  <span onClick={() => alert("Clicou em Conta!")}>Conta</span>
+                </div>
+              </Container>
+            </div>
+          </>
+        ) : null}
       </div>
     </>
   );
