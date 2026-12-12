@@ -1,8 +1,8 @@
 {  "products": [
     {
       "id": 1,
-      "name": "Monitor Gammer Snamsung",
-      "image": "https://res.cloudinary.com/my-owne/image/upload/v1790509255/bj7k7vvgmrwked8l9f5i.png",
+      "name": "Teclado Red Dagron",
+      "image": " https://res.cloudinary.com/my-owne/image/upload/v1790509278/hsc3u5kzem5zm4izrono.png",      
       "rating": 4,
       "price": 4000
     },
@@ -22,8 +22,8 @@
     },
     {
       "id": 4,
-      "name": "Teclado Red Dagron",
-      "image": " https://res.cloudinary.com/my-owne/image/upload/v1790509278/hsc3u5kzem5zm4izrono.png",
+      "name": "Monior Genius",
+       "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "rating": 3,
       "price": 17500
     },

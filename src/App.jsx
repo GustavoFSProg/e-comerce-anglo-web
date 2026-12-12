@@ -29,7 +29,7 @@ const Card = styled.div`
     display: flex;
     /* flex-direction: column; */
     width: 100%;
-    height: 515px;
+    height: 449px;
     padding-top: 33px;
     /* padding-bottom: 33px; */
   }
@@ -145,7 +145,7 @@ function App() {
                 <Card>
                   <img
                     src={items.image}
-                    style={{ borderRadius: "15px", marginTop: "20px" }}
+                    style={{ borderRadius: "15px", marginTop: "-45px" }}
                     width="250"
                     height="200"
                   />
