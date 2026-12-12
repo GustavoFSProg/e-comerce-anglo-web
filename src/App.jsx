@@ -6,12 +6,13 @@ import Navbar from "./components/Navbar/Navbar";
 import Header from "./components/Header/Header";
 import imagem from "../src/images/01.jpg";
 import { RiStarSLine } from "react-icons/ri";
+import { RiStarSFill } from "react-icons/ri";
 import Moeda from "./FormatarMoeda";
 
 const Card = styled.div`
   display: flex;
   /* width: 80%; */
-  height: 550px;
+  height: 476px;
   background: lightgray;
   /* background: #e07800; */
   /* background: #292f32; */
@@ -28,9 +29,9 @@ const Card = styled.div`
     display: flex;
     /* flex-direction: column; */
     width: 100%;
-    height: auto;
+    height: 509px;
     padding-top: 33px;
-    padding-bottom: 33px;
+    /* padding-bottom: 33px; */
   }
 `;
 
@@ -85,6 +86,50 @@ const BodyContainer = styled.div`
   }
 `;
 
+const ButtonOrange = styled.button`
+  display: flex;
+  cursor: pointer;
+  width: 94%;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background-color: orange;
+  color: white;
+  font-size: 18px;
+  border-radius: 7px;
+  margin-top: 30px;
+  transition: ease all 0.7s;
+  font-weight: bold;
+
+  &:hover {
+    background: #878181;
+    /* color: black; */
+  }
+`;
+
+const ButtonBlue = styled.button`
+  display: flex;
+  cursor: pointer;
+  width: 94%;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background-color: blue;
+  color: white;
+  font-size: 18px;
+  border-radius: 7px;
+  margin-top: 10px;
+  transition: ease all 0.7s;
+  font-weight: bold;
+
+  &:hover {
+    background: green;
+    color: lightgray;
+  }
+`;
+
 function App() {
   return (
     <>
@@ -93,16 +138,11 @@ function App() {
         <Header />
         <BodyContainer>
           <h2 style={{ marginTop: "30px" }}>Produtos Selecionados</h2>
-          <hr style={{ width: "140px", color: "orange", marginTop: "5px" }} />
+          <hr style={{ width: "165px", color: "orange", marginTop: "5px" }} />
           <ContainerCards>
             {products.map((items) => {
               return (
                 <Card>
-                  {/* <buttom
-                    style={{ cursor: "pointer", width: "100px" }}
-                    // onClick={() => goToProfile(items.id)}
-                  > */}
-
                   <img
                     src={items.image}
                     style={{ borderRadius: "15px", marginTop: "20px" }}
@@ -129,10 +169,10 @@ function App() {
                         marginTop: "9px",
                       }}
                     >
-                      <RiStarSLine />
-                      <RiStarSLine />
-                      <RiStarSLine />
-                      <RiStarSLine />
+                      <RiStarSFill />
+                      <RiStarSFill />
+                      <RiStarSFill />
+                      <RiStarSFill />
                       <RiStarSLine />
                     </div>
 
@@ -147,8 +187,13 @@ function App() {
                     >
                       {Moeda.formatar(items.price)}
                     </p>
-                    {/* </buttom> */}
                   </div>
+                  <ButtonOrange onClick={() => alert("Botão Clicado!")}>
+                    Comprar Agora
+                  </ButtonOrange>
+                  <ButtonBlue onClick={() => alert("Botão Clicado!")}>
+                    Adicionar ao Carrinho
+                  </ButtonBlue>
                 </Card>
               );
             })}
