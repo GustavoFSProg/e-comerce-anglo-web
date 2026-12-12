@@ -1,43 +1,43 @@
 {  "products": [
     {
       "id": 1,
-      "name": "Combo Gamer Meetion",
-      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
+      "name": "Monitor Gammer Snamsung",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1790509255/bj7k7vvgmrwked8l9f5i.png",
       "rating": 4,
       "price": 4000
     },
     {
       "id": 2,
       "name": "Msi GeFore Gtx 1650",
-      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1790509149/tgy0zkt2mm899llelm9t.png",
       "rating": 5,
       "price": 20000
     },
     {
       "id": 3,
       "name": "Dualsense PS5",
-      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1790509180/vjpnlzf8rm0uitmhq2qj.png",
       "rating": 5,
       "price": 4000
     },
     {
       "id": 4,
       "name": "Teclado Red Dagron",
-      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
+      "image": " https://res.cloudinary.com/my-owne/image/upload/v1790509278/hsc3u5kzem5zm4izrono.png",
       "rating": 3,
       "price": 17500
     },
     {
       "id": 5,
-      "name": "Monitor Gammer Snamsung",
-      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
+      "name": "Placa de Vídeo TS-100",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1790509407/esyqlqvdoshxjscxp2bh.png",
       "rating": 5,
       "price": 115000
     },
     {
       "id": 6,
       "name": "PS5 - Slim",
-      "image": " https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1790509383/a4ch3rlvgwyfkujcq3mq.jpg",
       "rating": 5,
       "price": 110000
     },
