@@ -40,3 +40,32 @@
       "rating": 5,
       "price": 450000
     }
+
+      {
+      "id": 9,
+      "name": "Memória de 512 GB",
+      "image": "../src/images/memoria-corsair-vengeance-rgb-pro-16gb-2x8gb-3200mhz.png",
+      "rating": 5,
+      "price": 45000
+    },
+    {
+      "id": 10,
+      "name": "Placa de vídeo Radeon-950",
+      "image": "../src/images/amd-radeon-6800-xt.png",
+      "rating": 5,
+      "price": 14000
+    },
+    {
+      "id": 11,
+      "name": "Placa de Vídeo G-Force",
+      "image": "../src/images/placa-de-video-msi-nvidia-geforce-rtx-3060-ventus-2x-12gb.png",
+      "rating": 5,
+      "price": 54000
+    },
+    {
+      "id": 12,
+      "name": "Acer Nitro Vanguard",
+      "image": "../src/images/acer-nitro-5.png",
+      "rating": 5,
+      "price": 450000
+    }

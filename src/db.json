@@ -2,87 +2,59 @@
     {
       "id": 1,
       "name": "Combo Gamer Meetion",
-      "image": "./images/01.jpg",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "rating": 4,
       "price": 4000
     },
     {
       "id": 2,
       "name": "Msi GeFore Gtx 1650",
-      "image": "../src/images/placa-mae-asus-rog-strix-z590.png",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "rating": 5,
       "price": 20000
     },
     {
       "id": 3,
       "name": "Dualsense PS5",
-      "image": "../src/images/memoria-corsair-vengeance-rgb-pro-16gb-2x8gb-3200mhz.png",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "rating": 5,
       "price": 4000
     },
     {
       "id": 4,
       "name": "Teclado Red Dagron",
-      "image": "../src/images/teclado-redragon-draconic-k530.png",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "rating": 3,
       "price": 17500
     },
     {
       "id": 5,
       "name": "Monitor Gammer Snamsung",
-      "image": "../src/images/monitor-gamer-samsung-led-27-odyssey-curvo.png",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "rating": 5,
       "price": 115000
     },
     {
       "id": 6,
       "name": "PS5 - Slim",
-      "image": "../src/images/ps5-slim.png",
+      "image": " https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "rating": 5,
       "price": 110000
     },
      {
       "id": 7,
       "name": "Asus Rog Phone 3 Gamer",
-      "image": "/images/processador-7-5700x3d.png",
-      "rating": 4,
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "price": 65000
     },
     {
       "id": 8,
       "name": "Headset Gammer Red",
-      "image": "../src/images/headset-gamer-hyperx-cloud-II.png",
+      "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "rating": 4,
       "price": 80500
-    },
-    {
-      "id": 9,
-      "name": "Memória de 512 GB",
-      "image": "../src/images/memoria-corsair-vengeance-rgb-pro-16gb-2x8gb-3200mhz.png",
-      "rating": 5,
-      "price": 45000
-    },
-    {
-      "id": 10,
-      "name": "Placa de vídeo Radeon-950",
-      "image": "../src/images/amd-radeon-6800-xt.png",
-      "rating": 5,
-      "price": 14000
-    },
-    {
-      "id": 11,
-      "name": "Placa de Vídeo G-Force",
-      "image": "../src/images/placa-de-video-msi-nvidia-geforce-rtx-3060-ventus-2x-12gb.png",
-      "rating": 5,
-      "price": 54000
-    },
-    {
-      "id": 12,
-      "name": "Acer Nitro Vanguard",
-      "image": "../src/images/acer-nitro-5.png",
-      "rating": 5,
-      "price": 450000
     }
+  
   
   ]
 }
