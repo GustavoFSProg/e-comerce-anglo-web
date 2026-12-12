@@ -9,8 +9,13 @@ import "./Header.css";
 import styled from "styled-components";
 
 const Text = styled.div`
+  display: flex;
+  flex-direction: column;
+
   @media screen and (max-width: 800px) {
-    display: none;
+    display: flex;
+    font-size: 16px;
+    margin-top: 80px;
   }
 `;
 
@@ -27,35 +32,60 @@ const Imagem = styled.img`
 
   @media screen and (max-width: 800px) {
     margin-top: 100px;
-    width: 500px;
+    width: 485;
+    height: 245px;
     /* margin-left: -350px; */
+  }
+`;
+
+const H2 = styled.p`
+  font-size: 34px;
+  font-weight: bold;
+  @media screen and (max-width: 800px) {
+    font-size: 24px;
+    margin-top: 20px;
+  }
+`;
+
+const VerLink = styled.span`
+  @media screen and (max-width: 800px) {
+    width: 500px;
+  }
+`;
+
+const P = styled.p`
+  font-size: 19px;
+  width: 620px;
+  @media screen and (max-width: 800px) {
+    margin-top: -30px;
+    width: 320px;
   }
 `;
 
 function Header() {
   return (
     <>
-      <div className="container">
+      {/* <div className="container">
         <h1>Bem-vindo à Nossa Loja</h1>
         <br />
         <br />
-        <p>Encontre os melhores produtos com os melhores preços!</p>
-      </div>
+        <p>Encontre os melhores produtos com os melhores preços!</p> */}
+      {/* </div> */}
       <header>
         <div className="inner-content">
           <div className="left-side">
             <Text>
-              <h2>Dê Um Novo Estilo ao Seu Trabalho!</h2>
-              <p>
+              <H2>Dê Um Novo Estilo ao Seu Trabalho!</H2>
+              <P>
                 Sucesso nem sempre tem a ver com a grandeza. Tem a ver com
                 consistência. Trabalho duro consistente supera o sucesso. A
                 grandeza virá.
-              </p>
+              </P>
             </Text>
             <MobileDiv></MobileDiv>
 
             <Link to="/produtos" className="see-more-btn">
-              <span>Ver Agora</span>
+              <VerLink>Ver Agora</VerLink>
               <FontAwesomeIcon icon={faChevronRight} />
             </Link>
           </div>

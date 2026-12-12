@@ -75,6 +75,10 @@ header .right-side img {
     gap: 2rem;
     padding: 1.5rem;
     padding-top: 3rem;
+    display: flex;
+  flex-direction: column;
+
+
   }
 
   header .left-side{
@@ -83,15 +87,19 @@ header .right-side img {
 
 
 header .right-side img {
-  width: 100%;
+  width: 77%;
+  margin-top: -95px;
+  margin-left: 30px;
 }
 
 .see-more-btn{
   font-size: 18px;
-  width: 100%;
+  width: 600px;
+  margin-top: -92px;
 }
 header{
-  display: none;
+  display: flex;
+  flex-direction: column;
 
 }
 
