@@ -6,6 +6,7 @@ import Navbar from "./components/Navbar/Navbar";
 import Header from "./components/Header/Header";
 import imagem from "../src/images/01.jpg";
 import { RiStarSLine } from "react-icons/ri";
+import Moeda from "./FormatarMoeda";
 
 const Card = styled.div`
   display: flex;
@@ -141,9 +142,10 @@ function App() {
                         // textIndent: "18px",
                         textAlign: "justify",
                         marginTop: "9px",
+                        fontWeight: "bold",
                       }}
                     >
-                      R$ {items.price}
+                      {Moeda.formatar(items.price)}
                     </p>
                     {/* </buttom> */}
                   </div>
