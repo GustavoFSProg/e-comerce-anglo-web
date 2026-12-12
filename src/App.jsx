@@ -29,7 +29,7 @@ const Card = styled.div`
     display: flex;
     /* flex-direction: column; */
     width: 100%;
-    height: 479px;
+    height: 465px;
     padding-top: 33px;
     /* padding-bottom: 33px; */
   }
@@ -96,7 +96,7 @@ const ButtonOrange = styled.button`
   border: none;
   background-color: orange;
   color: white;
-  font-size: 18px;
+  font-size: 16px;
   border-radius: 7px;
   margin-top: 60px;
   transition: ease all 0.7s;
@@ -120,7 +120,7 @@ const ButtonBlue = styled.button`
   border: none;
   background-color: blue;
   color: white;
-  font-size: 18px;
+  font-size: 16px;
   border-radius: 7px;
   margin-top: 10px;
   transition: ease all 0.7s;
@@ -135,9 +135,13 @@ const ButtonBlue = styled.button`
 const Imagem = styled.img`
   border-radius: 15px;
   margin-top: -6px;
+  width: 250px;
+  height: 200px;
 
   @media screen and (max-width: 750px) {
     margin-top: -45px;
+    width: 220px;
+    height: 180px;
   }
 `;
 
@@ -154,7 +158,7 @@ function App() {
             {products.map((items) => {
               return (
                 <Card>
-                  <Imagem src={items.image} width="250" height="200" />
+                  <Imagem src={items.image} />
                   <div
                     style={{
                       display: "flex",
@@ -167,7 +171,7 @@ function App() {
                       paddingLeft: "10px",
                     }}
                   >
-                    <h2 style={{ fontSize: "22px", marginTop: "20px" }}>
+                    <h2 style={{ fontSize: "19px", marginTop: "20px" }}>
                       {items.name}
                     </h2>
                     <div
