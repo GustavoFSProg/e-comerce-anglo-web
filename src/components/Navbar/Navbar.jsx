@@ -26,7 +26,7 @@ const Container = styled.div`
   display: flex;
   width: auto;
   height: 180px;
-  background-color: green;
+  background-color: #e39c1a;
   position: absolute;
   margin-top: 140px;
   flex-direction: column;
