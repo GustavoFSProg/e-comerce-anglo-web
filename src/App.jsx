@@ -12,7 +12,7 @@ import Moeda from "./FormatarMoeda";
 const Card = styled.div`
   display: flex;
   /* width: 80%; */
-  height: 476px;
+  height: 500px;
   background: lightgray;
   /* background: #e07800; */
   /* background: #292f32; */
@@ -29,7 +29,7 @@ const Card = styled.div`
     display: flex;
     /* flex-direction: column; */
     width: 100%;
-    height: 449px;
+    height: 479px;
     padding-top: 33px;
     /* padding-bottom: 33px; */
   }
@@ -98,12 +98,14 @@ const ButtonOrange = styled.button`
   color: white;
   font-size: 18px;
   border-radius: 7px;
-  margin-top: 30px;
+  margin-top: 60px;
   transition: ease all 0.7s;
   font-weight: bold;
 
   &:hover {
     background: #878181;
+    margin-top: 80px;
+
     /* color: black; */
   }
 `;
@@ -130,6 +132,15 @@ const ButtonBlue = styled.button`
   }
 `;
 
+const Imagem = styled.img`
+  border-radius: 15px;
+  margin-top: -6px;
+
+  @media screen and (max-width: 750px) {
+    margin-top: -45px;
+  }
+`;
+
 function App() {
   return (
     <>
@@ -143,12 +154,7 @@ function App() {
             {products.map((items) => {
               return (
                 <Card>
-                  <img
-                    src={items.image}
-                    style={{ borderRadius: "15px", marginTop: "-45px" }}
-                    width="250"
-                    height="200"
-                  />
+                  <Imagem src={items.image} width="250" height="200" />
                   <div
                     style={{
                       display: "flex",
