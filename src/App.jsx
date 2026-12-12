@@ -153,7 +153,14 @@ function App() {
         <Header />
         <BodyContainer>
           <h2 style={{ marginTop: "30px" }}>Produtos Selecionados</h2>
-          <hr style={{ width: "165px", color: "orange", marginTop: "5px" }} />
+          <hr
+            style={{
+              width: "165px",
+              color: "orange",
+              background: "orange",
+              marginTop: "5px",
+            }}
+          />
           <ContainerCards>
             {products.map((items) => {
               return (
