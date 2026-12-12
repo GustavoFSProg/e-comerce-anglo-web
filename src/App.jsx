@@ -5,21 +5,23 @@ import "./index.css";
 import Navbar from "./components/Navbar/Navbar";
 import Header from "./components/Header/Header";
 import imagem from "../src/images/01.jpg";
+import { RiStarSLine } from "react-icons/ri";
 
 const Card = styled.div`
   display: flex;
-  width: 90%;
+  /* width: 80%; */
   height: 550px;
-  /* background: #235b75; */
-  background: #1d4c62;
-  /* background: #173d4f; */
+  background: lightgray;
+  /* background: #e07800; */
+  /* background: #292f32; */
 
   align-items: center;
-  justify-content: center;
+  /* justify-content: center; */
   flex-direction: column;
   margin-top: 20px;
-  border-radius: 15px;
-  padding-top: 10px;
+  border-radius: 4px;
+  color: black;
+  border: 1px solid darkgrey;
 
   @media screen and (max-width: 750px) {
     display: flex;
@@ -33,9 +35,10 @@ const Card = styled.div`
 
 const ContainerCards = styled.div`
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
-  width: 100%;
+  width: 80%;
+  /* background: blue; */
 
   @media screen and (max-width: 750px) {
     display: flex;
@@ -69,11 +72,12 @@ const ContainerGeral = styled.div`
 
 const BodyContainer = styled.div`
   display: flex;
-  width: 85%;
+  width: 100%;
   align-items: center;
   justify-content: center;
   // background: "green",
   margin-left: 45px;
+  flex-direction: column;
 
   @media screen and (max-width: 750px) {
     margin-left: 10px;
@@ -87,35 +91,63 @@ function App() {
         <Navbar />
         <Header />
         <BodyContainer>
+          <h2 style={{ marginTop: "30px" }}>Produtos Selecionados</h2>
+          <hr style={{ width: "140px", color: "orange", marginTop: "5px" }} />
           <ContainerCards>
             {products.map((items) => {
               return (
-                <buttom
-                  style={{ cursor: "pointer" }}
-                  // onClick={() => goToProfile(items.id)}
-                >
-                  <Card>
-                    <img
-                      src={items.image}
-                      style={{ borderRadius: "15px" }}
-                      width="250"
-                      height="200"
-                    />
-                    <h2 style={{ fontSize: "27px", color: "#c3c6c7" }}>
+                <Card>
+                  {/* <buttom
+                    style={{ cursor: "pointer", width: "100px" }}
+                    // onClick={() => goToProfile(items.id)}
+                  > */}
+
+                  <img
+                    src={items.image}
+                    style={{ borderRadius: "15px", marginTop: "20px" }}
+                    width="250"
+                    height="200"
+                  />
+                  <div
+                    style={{
+                      display: "flex",
+                      flexDirection: "column",
+                      justifyItems: "flex-start",
+                      // alignItems: "center",
+                      width: "100%",
+                      height: "auto",
+                      // background: "green",
+                      paddingLeft: "10px",
+                    }}
+                  >
+                    <h2 style={{ fontSize: "22px", marginTop: "20px" }}>
                       {items.name}
                     </h2>
+                    <div
+                      style={{
+                        marginTop: "9px",
+                      }}
+                    >
+                      <RiStarSLine />
+                      <RiStarSLine />
+                      <RiStarSLine />
+                      <RiStarSLine />
+                      <RiStarSLine />
+                    </div>
+
                     <p
                       style={{
                         width: "80%",
-                        color: "#e1e4e6",
-                        textIndent: "18px",
+                        // textIndent: "18px",
                         textAlign: "justify",
+                        marginTop: "9px",
                       }}
                     >
-                      {items.price}
+                      R$ {items.price}
                     </p>
-                  </Card>
-                </buttom>
+                    {/* </buttom> */}
+                  </div>
+                </Card>
               );
             })}
           </ContainerCards>
