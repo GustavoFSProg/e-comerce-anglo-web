@@ -1,16 +1,11 @@
 // import "./App.css";
 
 import { Link } from "react-router-dom";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faBars,
-  faSearch,
-  faShoppingCart,
-} from "@fortawesome/free-solid-svg-icons";
-
+import { products } from "./db.json";
 import "./index.css";
 import Navbar from "./components/Navbar/Navbar";
 import Header from "./components/Header/Header";
+import imagem from "../src/images/01.jpg";
 
 function App() {
   return (
@@ -18,6 +13,17 @@ function App() {
       <div className="app">
         <Navbar />
         <Header />
+        {products.map((itens) => {
+          return (
+            <>
+              <div>
+                <p>{itens.name}</p>
+                <img src={itens.image} width="200" alt="imagens" />
+                <p>{itens.price}</p>
+              </div>
+            </>
+          );
+        })}
       </div>
     </>
   );

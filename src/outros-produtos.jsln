@@ -1,0 +1,42 @@
+  {
+      "id": 7,
+      "name": "Asus Rog Phone 3 Gamer",
+      "image": "/images/products/product-10.png",
+      "rating": 4,
+      "price": 65000
+    },
+    {
+      "id": 8,
+      "name": "Xiaomi 13 Ultra",
+      "image": "/images/products/product-11.png",
+      "rating": 4,
+      "price": 80500
+    },
+    {
+      "id": 9,
+      "name": "Xbox Series X",
+      "image": "/images/products/product-12.png",
+      "rating": 5,
+      "price": 45000
+    },
+    {
+      "id": 10,
+      "name": "Racingwheel GT480 Ferrari",
+      "image": "/images/products/product-13.png",
+      "rating": 5,
+      "price": 14000
+    },
+    {
+      "id": 11,
+      "name": "PlayStation 5",
+      "image": "/images/products/product-14.png",
+      "rating": 5,
+      "price": 54000
+    },
+    {
+      "id": 12,
+      "name": "Gaming Desktop RTX 3090Ti",
+      "image": "/images/products/product-15.png",
+      "rating": 5,
+      "price": 450000
+    }

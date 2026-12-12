@@ -2,86 +2,87 @@
     {
       "id": 1,
       "name": "Combo Gamer Meetion",
-      "image": "/images/products/product-4.png",
+      "image": "../src/images/01.jpg",
       "rating": 4,
       "price": 4000
     },
     {
       "id": 2,
       "name": "Msi GeFore Gtx 1650",
-      "image": "/images/products/product-5.png",
+      "image": "../src/images/placa-mae-asus-rog-strix-z590.png",
       "rating": 5,
       "price": 20000
     },
     {
       "id": 3,
       "name": "Dualsense PS5",
-      "image": "/images/products/product-6.png",
+      "image": "../src/images/memoria-corsair-vengeance-rgb-pro-16gb-2x8gb-3200mhz.png",
       "rating": 5,
       "price": 4000
     },
     {
       "id": 4,
-      "name": "Cadeira Gamer Frizzi",
-      "image": "/images/products/product-7.png",
+      "name": "Teclado Red Dagron",
+      "image": "../src/images/teclado-redragon-draconic-k530.png",
       "rating": 3,
       "price": 17500
     },
     {
       "id": 5,
-      "name": "iPhone 14 Pro Max 512GB",
-      "image": "/images/products/product-8.png",
+      "name": "Monitor Gammer Snamsung",
+      "image": "../src/images/monitor-gamer-samsung-led-27-odyssey-curvo.png",
       "rating": 5,
       "price": 115000
     },
     {
       "id": 6,
-      "name": "Samsung Galaxy S23 Ultra 1TB",
-      "image": "/images/products/product-9.png",
+      "name": "PS5 - Slim",
+      "image": "../src/images/ps5-slim.png",
       "rating": 5,
       "price": 110000
     },
-    {
+     {
       "id": 7,
       "name": "Asus Rog Phone 3 Gamer",
-      "image": "/images/products/product-10.png",
+      "image": "../src/images/processador-7-5700x3d.png",
       "rating": 4,
       "price": 65000
     },
     {
       "id": 8,
-      "name": "Xiaomi 13 Ultra",
-      "image": "/images/products/product-11.png",
+      "name": "Headset Gammer Red",
+      "image": "../src/images/headset-gamer-hyperx-cloud-II.png",
       "rating": 4,
       "price": 80500
     },
     {
       "id": 9,
-      "name": "Xbox Series X",
-      "image": "/images/products/product-12.png",
+      "name": "Memória de 512 GB",
+      "image": "../src/images/memoria-corsair-vengeance-rgb-pro-16gb-2x8gb-3200mhz.png",
       "rating": 5,
       "price": 45000
     },
     {
       "id": 10,
-      "name": "Racingwheel GT480 Ferrari",
-      "image": "/images/products/product-13.png",
+      "name": "Placa de vídeo Radeon-950",
+      "image": "../src/images/amd-radeon-6800-xt.png",
       "rating": 5,
       "price": 14000
     },
     {
       "id": 11,
-      "name": "PlayStation 5",
-      "image": "/images/products/product-14.png",
+      "name": "Placa de Vídeo G-Force",
+      "image": "../src/images/placa-de-video-msi-nvidia-geforce-rtx-3060-ventus-2x-12gb.png",
       "rating": 5,
       "price": 54000
     },
     {
       "id": 12,
-      "name": "Gaming Desktop RTX 3090Ti",
-      "image": "/images/products/product-15.png",
+      "name": "Acer Nitro Vanguard",
+      "image": "../src/images/acer-nitro-5.png",
       "rating": 5,
       "price": 450000
     }
+  
   ]
 }
