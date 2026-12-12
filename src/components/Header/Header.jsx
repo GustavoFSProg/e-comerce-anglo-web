@@ -42,7 +42,7 @@ const H2 = styled.p`
   font-size: 34px;
   font-weight: bold;
   @media screen and (max-width: 800px) {
-    font-size: 24px;
+    font-size: 27px;
     margin-top: 20px;
   }
 `;
@@ -59,6 +59,7 @@ const P = styled.p`
   @media screen and (max-width: 800px) {
     margin-top: -30px;
     width: 320px;
+    font-size: 17px;
   }
 `;
 
@@ -75,12 +76,17 @@ function Header() {
         <div className="inner-content">
           <div className="left-side">
             <Text>
-              <H2>Dê Um Novo Estilo ao Seu Trabalho!</H2>
+              <H2>Veja nossos novos Produtos!</H2>
               <P>
+                Com essa variedade de opções em produtos de tecnologia para
+                celulares, notebooks, computadores você encontrará a melhor
+                opção para sua demanda, em casa, no trabalho.
+              </P>
+              {/* <P>
                 Sucesso nem sempre tem a ver com a grandeza. Tem a ver com
                 consistência. Trabalho duro consistente supera o sucesso. A
                 grandeza virá.
-              </P>
+              </P> */}
             </Text>
             <MobileDiv></MobileDiv>
 

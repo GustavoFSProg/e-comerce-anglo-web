@@ -34,6 +34,9 @@ header .inner-content{
 
 header .left-side{
   color: #ffff;
+
+    overflow-y: hidden;
+    scrollbar-width: none;
 }
 
 header .left-side h2 {

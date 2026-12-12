@@ -26,7 +26,7 @@ const Container = styled.div`
   display: flex;
   width: auto;
   height: 180px;
-  background-color: #e39c1a;
+  background-color: #a16d0d;
   position: absolute;
   margin-top: 140px;
   flex-direction: column;
@@ -54,7 +54,7 @@ function Navbar() {
       <div className="app">
         <div className="nav">
           <h1 className="logo">
-            <span style={{ color: "orange" }}>ROCK</span>
+            <span style={{ color: "orange" }}>TECH</span>
             <span>STORE</span>
           </h1>
           <div className="inner-content">
