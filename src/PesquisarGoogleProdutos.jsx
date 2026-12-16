@@ -167,21 +167,21 @@ export function BuscaProdutos() {
       <div
         style={{
           display: "flex",
-          width: "50%",
+          width: "100%",
           alignItems: "center",
           flexDirection: "column",
-          marginLeft: "300px",
+          marginLeft: "-20px",
           marginTop: "20px",
         }}
       >
-        <p>Pesquisar</p>
+        <p style={{marginLeft: "-160px"}}>Pesquisar</p>
         <input
           type="search"
           style={{
             height: "36px",
             fontSize: "15px",
             width: "280px",
-            marginLeft: "200px",
+            marginLeft: "50px",
             borderRadius: "7px",
             padding: "10px",
             marginTop: "5px",
