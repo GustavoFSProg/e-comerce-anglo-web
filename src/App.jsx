@@ -8,6 +8,9 @@ import imagem from "../src/images/01.jpg";
 import { RiStarSLine } from "react-icons/ri";
 import { RiStarSFill } from "react-icons/ri";
 import Moeda from "./FormatarMoeda";
+import Footer from "./components/Footer/Footer";
+import FiltrarProdutos from "./FiltrarProdutos";
+import { BuscaProdutos } from "./PesquisarGoogleProdutos";
 
 const Card = styled.div`
   display: flex;
@@ -151,18 +154,9 @@ function App() {
       <div className="app">
         <Navbar />
         <Header />
-        <BodyContainer>
-          <h2 style={{ marginTop: "30px" }}>Produtos Selecionados</h2>
-          <hr
-            style={{
-              width: "165px",
-              color: "orange",
-              background: "orange",
-              marginTop: "5px",
-            }}
-          />
-          <ContainerCards>
-            {products.map((items) => {
+
+        <BuscaProdutos />
+        {/* {products.map((items) => {
               return (
                 <Card>
                   <Imagem src={items.image} />
@@ -213,12 +207,12 @@ function App() {
                   </ButtonBlue>
                 </Card>
               );
-            })}
-          </ContainerCards>
-        </BodyContainer>
+            })} */}
+
         <br />
         <br />
         <br />
+        <Footer />
       </div>
     </>
   );
