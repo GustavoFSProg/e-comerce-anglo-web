@@ -31,10 +31,11 @@ const Imagem = styled.img`
   /* background: green; */
 
   @media screen and (max-width: 800px) {
-    margin-top: 100px;
-    width: 485;
-    height: 245px;
+    // margin-top: 100px;
+    // width: 485;
+    // height: 245px;
     /* margin-left: -350px; */
+    display: none;
   }
 `;
 
