@@ -15,7 +15,7 @@ const Text = styled.div`
   @media screen and (max-width: 800px) {
     display: flex;
     font-size: 16px;
-    margin-top: 80px;
+    margin-top: 45px;
   }
 `;
 
@@ -57,9 +57,10 @@ const P = styled.p`
   font-size: 19px;
   width: 620px;
   @media screen and (max-width: 800px) {
-    margin-top: -30px;
-    width: 320px;
-    font-size: 17px;
+    // margin-top: -30px;
+    // width: 320px;
+    // font-size: 17px;
+    display: none;
   }
 `;
 

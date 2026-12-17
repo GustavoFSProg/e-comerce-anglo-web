@@ -174,17 +174,30 @@ export function BuscaProdutos() {
           marginTop: "20px",
         }}
       >
-        <p style={{marginLeft: "-160px"}}>Pesquisar</p>
+        <p style={{ marginLeft: "-80px" }}>Pesquisar Produtos</p>
         <input
           type="search"
+          // style={{
+          //   height: "36px",
+          //   fontSize: "15px",
+          //   width: "280px",
+          //   marginLeft: "50px",
+          //   borderRadius: "7px",
+          //   padding: "10px",
+          //   marginTop: "5px",
+          // }}
+
           style={{
-            height: "36px",
-            fontSize: "15px",
-            width: "280px",
-            marginLeft: "50px",
-            borderRadius: "7px",
-            padding: "10px",
+            height: "25px",
+            width: "270px",
+            borderRradius: "5px",
+            padding: "15px",
+            border: "none",
+            borderBottom: " 1px solid #ccc",
+            fontSize: " 15px",
+            background: "#f6f4f4",
             marginTop: "5px",
+            marginLeft: "50px",
           }}
           value={termo}
           onChange={(e) => setTermo(e.target.value)}
