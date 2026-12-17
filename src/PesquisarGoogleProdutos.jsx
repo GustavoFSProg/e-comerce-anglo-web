@@ -34,7 +34,7 @@ const Card = styled.div`
     display: flex;
     /* flex-direction: column; */
     width: 100%;
-    height: 465px;
+    height: 442px;
     padding-top: 33px;
     /* padding-bottom: 33px; */
   }
@@ -113,6 +113,11 @@ const ButtonOrange = styled.button`
 
     /* color: black; */
   }
+
+  @media screen and (max-width: 750px) {
+    height: 42px;
+    font-size: 15px;
+  }
 `;
 
 const ButtonBlue = styled.button`
@@ -134,6 +139,11 @@ const ButtonBlue = styled.button`
   &:hover {
     background: green;
     color: lightgray;
+  }
+
+  @media screen and (max-width: 750px) {
+    height: 42px;
+    font-size: 15px;
   }
 `;
 
@@ -174,7 +184,7 @@ export function BuscaProdutos() {
           marginTop: "20px",
         }}
       >
-        <p style={{ marginLeft: "-80px" }}>Pesquisar Produtos</p>
+        <p style={{ marginLeft: "-74px" }}>Pesquisar Produtos</p>
         <input
           type="search"
           // style={{
@@ -188,13 +198,13 @@ export function BuscaProdutos() {
           // }}
 
           style={{
-            height: "25px",
+            height: "37px",
             width: "270px",
-            borderRradius: "5px",
+            borderRradius: "7px",
             padding: "15px",
             border: "none",
             borderBottom: " 1px solid #ccc",
-            fontSize: " 15px",
+            fontSize: "17px",
             background: "#f6f4f4",
             marginTop: "5px",
             marginLeft: "50px",
@@ -216,12 +226,12 @@ export function BuscaProdutos() {
         />
         <ContainerCards>
           {produtosFiltrados.length === 0 ? (
-            <p>Nenhum produto encontrado.</p>
+            <p style={{ marginTop: "28px" }}>Nenhum produto encontrado.</p>
           ) : (
             <>
               {produtosFiltrados.map((produto) => (
                 // <span key={produto.id}>
-                <div>
+                <>
                   {/* {produto.map((items) => { */}
                   <Card>
                     <Imagem src={produto.image} />
@@ -271,7 +281,7 @@ export function BuscaProdutos() {
                       Adicionar ao Carrinho
                     </ButtonBlue>
                   </Card>
-                </div>
+                </>
               ))}
             </>
           )}
