@@ -47,7 +47,7 @@ const ImagemB = styled.img`
     /* margin-left: -350px; */
     // width: 52%;
     /* background: green; */
-    margin-left: 188px;
+    margin-left: 202px;
     width: 94px;
     display: flex;
     padding-bottom: 16px;
