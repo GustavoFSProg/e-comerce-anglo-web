@@ -47,10 +47,10 @@ const ImagemB = styled.img`
     /* margin-left: -350px; */
     // width: 52%;
     /* background: green; */
-    margin-left: 202px;
-    width: 94px;
+    margin-left: 182px;
+    width: 120px;
     display: flex;
-    padding-bottom: 16px;
+    padding-bottom: 10px;
   }
 `;
 
