@@ -27,15 +27,30 @@ const MobileDiv = styled.div`
 `;
 
 const Imagem = styled.img`
-  /* width: 52%; */
+  width: 52%;
   /* background: green; */
-
+  margin-left: 5rem;
   @media screen and (max-width: 800px) {
     // margin-top: 100px;
     // width: 485;
     // height: 245px;
     /* margin-left: -350px; */
     display: none;
+  }
+`;
+const ImagemB = styled.img`
+  display: none;
+  @media screen and (max-width: 800px) {
+    margin-top: -115px;
+    // width: 485;
+    // height: 245px;
+    /* margin-left: -350px; */
+    // width: 52%;
+    /* background: green; */
+    margin-left: 238px;
+    width: 94px;
+    display: flex;
+    padding-bottom: 16px;
   }
 `;
 
@@ -103,6 +118,7 @@ function Header() {
             <Imagem src={HeaderImage} alt="Products" />
           </div>
         </div>
+        <ImagemB src={HeaderImage} alt="Products" />
       </header>
     </>
   );
