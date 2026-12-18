@@ -43,8 +43,8 @@ const H2 = styled.p`
   font-size: 34px;
   font-weight: bold;
   @media screen and (max-width: 800px) {
-    font-size: 27px;
-    margin-top: 20px;
+    font-size: 24px;
+    margin-top: 12px;
   }
 `;
 

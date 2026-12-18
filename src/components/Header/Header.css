@@ -76,11 +76,11 @@ header .right-side img {
 @media (max-width: 920px){
   header .inner-content{
     gap: 2rem;
-    padding: 1.5rem;
+    padding: 0.4rem;
     padding-top: 3rem;
     display: flex;
   flex-direction: column;
-   height: 297px;
+   height: 238px;
 
   }
 
@@ -98,7 +98,7 @@ header .right-side img {
 .see-more-btn{
   font-size: 18px;
   width: 600px;
-  margin-top: -92px;
+  margin-top: -96px;
 }
 header{
   display: flex;
