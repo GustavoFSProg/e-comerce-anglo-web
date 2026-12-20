@@ -125,7 +125,7 @@ const Card = styled.div`
     display: flex;
     /* flex-direction: column; */
     width: 100%;
-    height: 410px;
+    height: 430px;
     padding-top: 33px;
     /* padding-bottom: 33px; */
   }
