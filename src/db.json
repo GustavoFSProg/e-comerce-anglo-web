@@ -4,55 +4,55 @@
       "name": "Teclado Red Dagron",
       "image": " https://res.cloudinary.com/my-owne/image/upload/v1790509278/hsc3u5kzem5zm4izrono.png",      
       "rating": 4,
-      "price": 4000
+      "price": 160
     },
     {
       "id": 2,
       "name": "Msi GeFore Gtx 1650",
       "image": "https://res.cloudinary.com/my-owne/image/upload/v1790509149/tgy0zkt2mm899llelm9t.png",
       "rating": 5,
-      "price": 20000
+      "price": 859
     },
     {
       "id": 3,
       "name": "Dualsense PS5",
       "image": "https://res.cloudinary.com/my-owne/image/upload/v1790509180/vjpnlzf8rm0uitmhq2qj.png",
       "rating": 5,
-      "price": 4000
+      "price": 1200
     },
     {
       "id": 4,
       "name": "Monior Genius",
        "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "rating": 3,
-      "price": 17500
+      "price": 1350
     },
     {
       "id": 5,
       "name": "Placa de Vídeo TS-100",
       "image": "https://res.cloudinary.com/my-owne/image/upload/v1790509407/esyqlqvdoshxjscxp2bh.png",
       "rating": 5,
-      "price": 115000
+      "price": 950
     },
     {
       "id": 6,
       "name": "PS5 - Slim",
       "image": "https://res.cloudinary.com/my-owne/image/upload/v1790509383/a4ch3rlvgwyfkujcq3mq.jpg",
       "rating": 5,
-      "price": 110000
+      "price": 2100
     },
      {
       "id": 7,
       "name": "Asus Rog Phone 3 Gamer",
       "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
-      "price": 65000
+      "price": 900
     },
     {
       "id": 8,
       "name": "Headset Gammer Red",
       "image": "https://res.cloudinary.com/my-owne/image/upload/v1702736622/udqvrd9dwrzt88too60y.jpg",
       "rating": 4,
-      "price": 80500
+      "price": 240
     }
   
   
