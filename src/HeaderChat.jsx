@@ -8,17 +8,20 @@ export default function Header({ onOpenCart }) {
   return (
     <header className="header">
       <div className="container header-content">
-        <a href="/" className="logo">
-          <Store size={28} />
-          <span>
-            Shop<span className="highlight">Now</span>
-          </span>
-        </a>
+        <h1 className="logo">
+          <span style={{ color: "orange" }}>TECH</span>
+          <span>STORE</span>
+        </h1>
+        <div className="inner-content">
+          <div className="ul">
+            <span onClick={() => alert("Clicou em Home!")}>Home</span>
 
-        <nav>
-          <a href="#inicio">Início</a>
-          <a href="#produtos">Produtos</a>
-        </nav>
+            <span onClick={() => alert("Clicou em Produtos!")}>Produtos</span>
+            <span onClick={() => alert("Clicou em Sobre!")}>Sobre</span>
+            <span onClick={() => alert("Clicou em Contatos!")}>Contatos</span>
+            <span onClick={() => alert("Clicou em Conta!")}>Conta</span>
+          </div>
+        </div>
 
         <button className="cart-button" onClick={onOpenCart}>
           <ShoppingCart size={22} />
