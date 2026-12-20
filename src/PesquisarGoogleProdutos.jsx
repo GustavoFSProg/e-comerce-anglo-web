@@ -247,7 +247,7 @@ const Imagem = styled.img`
   @media screen and (max-width: 750px) {
     margin-top: -45px;
     width: 220px;
-    height: 244px;
+    height: 290px;
   }
 `;
 
