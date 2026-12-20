@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { products } from "./db.json";
 import "./index.css";
 import Navbar from "./components/Navbar/Navbar";
-import Header from "./components/Header/Header";
 import imagem from "../src/images/01.jpg";
 import { RiStarSLine } from "react-icons/ri";
 import { RiStarSFill } from "react-icons/ri";
@@ -11,6 +10,10 @@ import Moeda from "./FormatarMoeda";
 import Footer from "./components/Footer/Footer";
 import FiltrarProdutos from "./FiltrarProdutos";
 import { BuscaProdutos } from "./PesquisarGoogleProdutos";
+// import Header from "./HeaderChat";
+import "./style.css";
+import Cart from "./components/Cart";
+import Header from "./HeaderChat";
 
 const Card = styled.div`
   display: flex;
@@ -151,9 +154,10 @@ const Imagem = styled.img`
 function App() {
   return (
     <>
-      <div className="app">
-        <Navbar />
-        <Header />
+      <div>
+        {/* <Navbar /> */}
+        {/* <Cart /> */}
+        {/* <Header /> */}
 
         <BuscaProdutos />
         {/* {products.map((items) => {
