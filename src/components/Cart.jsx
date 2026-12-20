@@ -93,8 +93,11 @@ export default function Cart({ isOpen, onClose }) {
               <strong>{formatPrice(totalPrice)}</strong>
             </div>
 
-            <button className="checkout-button" onClick={checkout}>
-              Finalizar pedido pelo WhatsApp
+            <button
+              className="checkout-button"
+              onClick={() => alert("Pedido Finalizado!")}
+            >
+              Finalizar pedido
             </button>
 
             <button className="clear-button" onClick={clearCart}>
