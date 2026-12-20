@@ -125,7 +125,7 @@ const Card = styled.div`
     display: flex;
     /* flex-direction: column; */
     width: 100%;
-    height: 442px;
+    height: 410px;
     padding-top: 33px;
     /* padding-bottom: 33px; */
   }
@@ -397,7 +397,7 @@ export function BuscaProdutos() {
                         justifyItems: "flex-start",
                         // alignItems: "center",
                         width: "100%",
-                        height: "auto",
+                        height: "380px",
                         // background: "green",
                         paddingLeft: "10px",
                       }}
@@ -435,10 +435,11 @@ export function BuscaProdutos() {
                         width: "300px",
                         justifyContent: "center",
                         fontSize: "15px",
-                        height: "41px",
+                        height: "60px",
+                        padding: "12px",
 
                         alignItems: "center",
-                        marginTop: "150px",
+                        // marginTop: "150px",
                       }}
                       className="add-button"
                       onClick={() => addToCart(produto)}
