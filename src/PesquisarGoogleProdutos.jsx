@@ -312,12 +312,22 @@ export function BuscaProdutos() {
                       </p>
                     </div>
                     <button
+                      style={{
+                        display: "flex",
+                        width: "300px",
+                        justifyContent: "center",
+                        fontSize: "15px",
+                        height: "41px",
+
+                        alignItems: "center",
+                        marginTop: "150px",
+                      }}
                       className="add-button"
                       onClick={() => addToCart(produto)}
                       aria-label={`Adicionar ${produto.name} ao carrinho`}
                     >
                       {/* <ShoppingCart size={19} /> */}
-                      Adicionar
+                      Adicionar ao Carrinho
                     </button>
                     {/* <ButtonOrange onClick={() => alert("Botão Clicado!")}>
                       Comprar Agora

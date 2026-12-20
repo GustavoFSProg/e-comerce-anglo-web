@@ -154,7 +154,7 @@ const Imagem = styled.img`
 function App() {
   return (
     <>
-      <div className="app">
+      <div>
         {/* <Navbar /> */}
         {/* <Cart /> */}
         {/* <Header /> */}
