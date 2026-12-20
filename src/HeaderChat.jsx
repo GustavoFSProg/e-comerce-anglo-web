@@ -65,7 +65,7 @@ export function ProductCard() {
             aria-label={`Adicionar ${products.name} ao carrinho`}
           >
             <ShoppingCart size={19} />
-            Adicionar
+            Adicionar Cart
           </button>
         </div>
       </div>
