@@ -8,7 +8,7 @@ export default function Header({ onOpenCart }) {
   return (
     <header className="header">
       <div className="container header-content">
-        <h1 className="logo">
+        <h1 style={{ marginLeft: "8px", fontSize: "22px" }} className="logo">
           <span style={{ color: "orange" }}>TECH</span>
           <span>STORE</span>
         </h1>

@@ -2,6 +2,9 @@ import { useMemo, useState } from "react";
 import { products } from "./db.json";
 import styled from "styled-components";
 
+import { faChevronRight } from "@fortawesome/free-solid-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+
 import { RiStarSLine } from "react-icons/ri";
 import { RiStarSFill } from "react-icons/ri";
 // import { ShoppingCart, Store } from "lucide-react";
@@ -13,6 +16,7 @@ import { useContext } from "react";
 import CartContext from "./contexts/CartContext";
 import Cart from "./components/Cart";
 import Header from "./HeaderChat";
+import { Link } from "react-router-dom";
 // import CartContext from "./contexts/CartContext";
 
 // const PRODUTOS = [
@@ -20,6 +24,86 @@ import Header from "./HeaderChat";
 //   { id: 2, nome: "Camiseta Algodão", preco: 79.9 },
 //   { id: 3, nome: "Mochila Notebook", preco: 199.0 },
 // ];
+
+const Text = styled.div`
+  display: flex;
+  flex-direction: column;
+
+  @media screen and (max-width: 800px) {
+    display: flex;
+    font-size: 16px;
+    margin-top: 45px;
+    height: auto;
+  }
+`;
+
+const NavContainer = styled.div`
+  display: none;
+
+  @media screen and (max-width: 800px) {
+    display: flex;
+    width: 100%;
+    height: 140px;
+    background: orange;
+    flex-direction: column;
+    color: white;
+  }
+`;
+
+const MobileDiv = styled.div`
+  @media screen and (max-width: 800px) {
+    display: flex;
+    margin-bottom: 80px;
+  }
+`;
+
+const ImagemB = styled.img`
+  display: none;
+  @media screen and (max-width: 800px) {
+    margin-top: -115px;
+    // width: 485;
+    // height: 245px;
+    /* margin-left: -350px; */
+    // width: 52%;
+    /* background: green; */
+    margin-left: 182px;
+    width: 135px;
+    display: flex;
+    padding-bottom: 10px;
+  }
+`;
+
+const H2 = styled.p`
+  font-size: 34px;
+  font-weight: bold;
+  margin-top: 1px;
+  @media screen and (max-width: 800px) {
+    font-size: 18px;
+    /* display: flex;
+    /* margin-top: 12px; */
+    /* height: 770px;
+    padding-left: 10px;
+    margin-top: -20px; */
+  }
+`;
+
+const VerLink = styled.span`
+  @media screen and (max-width: 800px) {
+    width: 500px;
+  }
+`;
+
+const P = styled.p`
+  font-size: 19px;
+  width: 620px;
+  margin-top: 30px;
+  @media screen and (max-width: 800px) {
+    // margin-top: -30px;
+    // width: 320px;
+    // font-size: 17px;
+    display: none;
+  }
+`;
 
 const Card = styled.div`
   display: flex;
@@ -187,6 +271,40 @@ export function BuscaProdutos() {
   return (
     <div className="app">
       <Header onOpenCart={() => setCartOpen(true)} />
+      <NavContainer>
+        {/* <Text> */}
+        <p
+          style={{
+            display: "flex",
+            padding: "20px",
+            fontSize: "22px",
+            fontWeight: "bold",
+          }}
+        >
+          Veja nossos novos Produtos!
+        </p>
+        <P>
+          Com essa variedade de opções em produtos de tecnologia para celulares,
+          notebooks, computadores você encontrará a melhor opção para sua
+          demanda, em casa, no trabalho.
+        </P>
+        {/* <P>
+                Sucesso nem sempre tem a ver com a grandeza. Tem a ver com
+                consistência. Trabalho duro consistente supera o sucesso. A
+                grandeza virá.
+              </P> */}
+        {/* </Text> */}
+        {/* <MobileDiv></MobileDiv> */}
+
+        <Link
+          style={{ marginTop: "8px", marginLeft: "30px" }}
+          to="/produtos"
+          className="see-more-btn"
+        >
+          <VerLink style={{ fontSize: "18px" }}>Ver Agora</VerLink>
+          <FontAwesomeIcon icon={faChevronRight} />
+        </Link>
+      </NavContainer>
 
       {/* const {totalItems} = useCart(); return (
       <header className="header">
