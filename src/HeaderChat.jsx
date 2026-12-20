@@ -10,7 +10,7 @@ export default function Header({ onOpenCart }) {
       <div className="container header-content">
         <h1 style={{ marginLeft: "8px", fontSize: "22px" }} className="logo">
           <span style={{ color: "orange" }}>TECH</span>
-          <span>STORE</span>
+          <span style={{ marginLeft: "-7px" }}>STORE</span>
         </h1>
         <div className="inner-content">
           <div className="ul">
