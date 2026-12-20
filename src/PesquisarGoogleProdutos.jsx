@@ -4,9 +4,16 @@ import styled from "styled-components";
 
 import { RiStarSLine } from "react-icons/ri";
 import { RiStarSFill } from "react-icons/ri";
+// import { ShoppingCart, Store } from "lucide-react";
 
 import Moeda from "./FormatarMoeda";
 import "./index.css";
+// import { useCart } from "./contexts/CartContext";
+import { useContext } from "react";
+import CartContext from "./contexts/CartContext";
+import Cart from "./components/Cart";
+import Header from "./HeaderChat";
+// import CartContext from "./contexts/CartContext";
 
 // const PRODUTOS = [
 //   { id: 1, nome: "Tênis Corrida", preco: 349.9 },
@@ -162,6 +169,11 @@ const Imagem = styled.img`
 
 export function BuscaProdutos() {
   const [termo, setTermo] = useState("");
+  const [cartOpen, setCartOpen] = useState(false);
+
+  // const { totalItems } = useCart();
+  // const { addToCart } = useCart();
+  const { addToCart } = useContext(CartContext);
 
   const produtosFiltrados = useMemo(() => {
     const busca = termo.trim().toLowerCase();
@@ -174,6 +186,31 @@ export function BuscaProdutos() {
 
   return (
     <div className="app">
+      <Header onOpenCart={() => setCartOpen(true)} />
+
+      {/* const {totalItems} = useCart(); return (
+      <header className="header">
+        <div className="container header-content">
+          <a href="/" className="logo">
+            <Store size={28} />
+            <span>
+              Shop<span className="highlight">Now</span>
+            </span>
+          </a>
+
+          <nav>
+            <a href="#inicio">Início</a>
+            <a href="#produtos">Produtos</a>
+          </nav>
+
+          <button className="cart-button">
+            <ShoppingCart size={22} />
+            <span>Carrinho</span>
+            <span className="cart-count">{totalItems}</span>
+          </button>
+        </div>
+      </header>
+      ); */}
       <div
         style={{
           display: "flex",
@@ -274,12 +311,20 @@ export function BuscaProdutos() {
                         {Moeda.formatar(produto.price)}
                       </p>
                     </div>
-                    <ButtonOrange onClick={() => alert("Botão Clicado!")}>
+                    <button
+                      className="add-button"
+                      onClick={() => addToCart(produto)}
+                      aria-label={`Adicionar ${produto.name} ao carrinho`}
+                    >
+                      {/* <ShoppingCart size={19} /> */}
+                      Adicionar
+                    </button>
+                    {/* <ButtonOrange onClick={() => alert("Botão Clicado!")}>
                       Comprar Agora
                     </ButtonOrange>
                     <ButtonBlue onClick={() => alert("Botão Clicado!")}>
                       Adicionar ao Carrinho
-                    </ButtonBlue>
+                    </ButtonBlue> */}
                   </Card>
                 </>
               ))}
@@ -287,6 +332,7 @@ export function BuscaProdutos() {
           )}
         </ContainerCards>
       </BodyContainer>
+      <Cart isOpen={cartOpen} onClose={() => setCartOpen(false)} />
     </div>
   );
 }
