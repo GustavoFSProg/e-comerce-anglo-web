@@ -329,7 +329,7 @@ export function BuscaProdutos() {
         {/* </Text> */}
         {/* <MobileDiv></MobileDiv> */}
         <VerContainer>
-          <Link style={{}} to="/produtos" className="see-more-btn">
+          <Link to="/produtos" className="see-more-btn">
             <VerLink style={{ fontSize: "18px" }}>Ver Agora</VerLink>
             <FontAwesomeIcon icon={faChevronRight} />
           </Link>
