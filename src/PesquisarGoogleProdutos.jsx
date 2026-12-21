@@ -17,6 +17,9 @@ import CartContext from "./contexts/CartContext";
 import Cart from "./components/Cart";
 import Header from "./HeaderChat";
 import { Link } from "react-router-dom";
+
+import HeaderImage from "./images/header-image.png";
+
 // import CartContext from "./contexts/CartContext";
 
 // const PRODUTOS = [
@@ -38,7 +41,12 @@ const Text = styled.div`
 `;
 
 const NavContainer = styled.div`
-  display: none;
+  display: flex;
+  width: 100%;
+  height: 450px;
+  background: orange;
+  flex-direction: column;
+  color: white;
 
   @media screen and (max-width: 800px) {
     display: flex;
@@ -97,6 +105,7 @@ const P = styled.p`
   font-size: 19px;
   width: 620px;
   margin-top: 30px;
+  margin-left: 110px;
   @media screen and (max-width: 800px) {
     // margin-top: -30px;
     // width: 320px;
@@ -251,6 +260,37 @@ const Imagem = styled.img`
   }
 `;
 
+const PFrase = styled.p`
+  display: flex;
+  padding: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  margin-left: 80px;
+  margin-top: 30px;
+
+  @media screen and (max-width: 750px) {
+    display: flex;
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-left: 0px;
+    margin-top: 0px;
+  }
+`;
+
+const VerContainer = styled.div`
+  display: flex;
+  margin-top: 68px;
+  margin-left: 130px;
+  /* background: blue; */
+
+  @media screen and (max-width: 750px) {
+    display: flex;
+    margin-top: 8px;
+    margin-left: 30px;
+  }
+`;
+
 export function BuscaProdutos() {
   const [termo, setTermo] = useState("");
   const [cartOpen, setCartOpen] = useState(false);
@@ -273,21 +313,14 @@ export function BuscaProdutos() {
       <Header onOpenCart={() => setCartOpen(true)} />
       <NavContainer>
         {/* <Text> */}
-        <p
-          style={{
-            display: "flex",
-            padding: "20px",
-            fontSize: "22px",
-            fontWeight: "bold",
-          }}
-        >
-          Veja nossos novos Produtos!
-        </p>
-        <P>
-          Com essa variedade de opções em produtos de tecnologia para celulares,
-          notebooks, computadores você encontrará a melhor opção para sua
-          demanda, em casa, no trabalho.
-        </P>
+        <div>
+          <PFrase>Veja nossos novos Produtos!</PFrase>
+          <P>
+            Com essa variedade de opções em produtos de tecnologia para
+            celulares, notebooks, computadores você encontrará a melhor opção
+            para sua demanda, em casa, no trabalho.
+          </P>
+        </div>
         {/* <P>
                 Sucesso nem sempre tem a ver com a grandeza. Tem a ver com
                 consistência. Trabalho duro consistente supera o sucesso. A
@@ -295,15 +328,15 @@ export function BuscaProdutos() {
               </P> */}
         {/* </Text> */}
         {/* <MobileDiv></MobileDiv> */}
-
-        <Link
-          style={{ marginTop: "8px", marginLeft: "30px" }}
-          to="/produtos"
-          className="see-more-btn"
-        >
-          <VerLink style={{ fontSize: "18px" }}>Ver Agora</VerLink>
-          <FontAwesomeIcon icon={faChevronRight} />
-        </Link>
+        <VerContainer>
+          <Link style={{}} to="/produtos" className="see-more-btn">
+            <VerLink style={{ fontSize: "18px" }}>Ver Agora</VerLink>
+            <FontAwesomeIcon icon={faChevronRight} />
+          </Link>
+          {/* <div className="right-side">
+            <Imagem src={HeaderImage} alt="Products" />
+          </div> */}
+        </VerContainer>
       </NavContainer>
 
       {/* const {totalItems} = useCart(); return (
