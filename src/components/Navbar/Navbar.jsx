@@ -11,6 +11,7 @@ import {
 import "./Navbar.css";
 import styled from "styled-components";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 // import MenuMobile from "../MenuMobile";
 
 const MenuBurguer = styled.div`
@@ -61,7 +62,7 @@ function Navbar() {
             <div className="ul">
               <span onClick={() => alert("Clicou em Home!")}>Home</span>
 
-              <span onClick={() => alert("Clicou em Produtos!")}>Produtos</span>
+              <Link to="/profile">Produto</Link>
               <span onClick={() => alert("Clicou em Sobre!")}>Sobre</span>
               <span onClick={() => alert("Clicou em Contatos!")}>Contatos</span>
               <span onClick={() => alert("Clicou em Conta!")}>Conta</span>
