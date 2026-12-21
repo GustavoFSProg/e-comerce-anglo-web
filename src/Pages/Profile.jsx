@@ -52,6 +52,17 @@ function Profile() {
     <>
       <Header onOpenCart={() => setCartOpen(true)} />
       <div style={{ display: "flex", widht: "100%", justifyContent: "center" }}>
+        {/* {products.map((produto, index) => { */}
+        {/* <>
+          {products[0].id === 1 ? (
+            <>
+              <p>ACHOU!</p>
+            </>
+          ) : (
+            <p>Não Achou</p>
+          )}
+        </> */}
+        {/* })} */}
         <Card>
           <Imagem src={products[0].image} alt={products[0].name} />
           <h2>{products[0].name}</h2>
@@ -75,11 +86,9 @@ function Profile() {
             onClick={() => addToCart(products[0])}
             aria-label={`Adicionar ${products[0].name} ao carrinho`}
           >
-            {/* <ShoppingCart size={19} /> */}
             Adicionar ao Carrinho
           </button>
         </Card>
-
         <Cart isOpen={cartOpen} onClose={() => setCartOpen(false)} />
       </div>
     </>
