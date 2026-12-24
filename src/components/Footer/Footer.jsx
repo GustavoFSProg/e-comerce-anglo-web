@@ -24,7 +24,7 @@ function Footer() {
   return (
     <>
       <Container>
-        <h4>
+        <h4 style={{ fontSize: "14px" }}>
           <span>
             Desenvolvido por
             <br />
