@@ -60,7 +60,7 @@ function Navbar() {
           </h1>
           <div className="inner-content">
             <div className="ul">
-              <span onClick={() => alert("Clicou em Home!")}>Home</span>
+              <Link to="/">Home</Link>
 
               <Link to="/profile">Produto</Link>
               <span onClick={() => alert("Clicou em Sobre!")}>Sobre</span>
@@ -150,16 +150,16 @@ function Navbar() {
                 >
                   {/* <p onClick={() => alert("Clicou em Home!")}>Inicio</p> */}
 
-                  <span
+                  <Link
+                    to="/"
                     style={{ cursor: "pointer" }}
                     onClick={() => alert("Clicou em Home!")}
                   >
                     Home
-                  </span>
+                  </Link>
 
-                  <span onClick={() => alert("Clicou em Produtos!")}>
-                    Produtos
-                  </span>
+                  <Link to="/profile">Produto</Link>
+
                   <span onClick={() => alert("Clicou em Sobre!")}>Sobre</span>
                   <span onClick={() => alert("Clicou em Contatos!")}>
                     Contatos

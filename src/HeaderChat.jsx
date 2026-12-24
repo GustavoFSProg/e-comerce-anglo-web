@@ -54,7 +54,9 @@ export default function Header({ onOpenCart }) {
           </h1>
           <div className="inner-content">
             <div className="ul">
-              <span onClick={() => alert("Clicou em Home!")}>Home</span>
+              <Link to="/" style={{ cursor: "pointer" }}>
+                Home
+              </Link>
 
               <Link to="/profile">Produto</Link>
               <span onClick={() => alert("Clicou em Sobre!")}>Sobre</span>
@@ -115,16 +117,11 @@ export default function Header({ onOpenCart }) {
               >
                 {/* <p onClick={() => alert("Clicou em Home!")}>Inicio</p> */}
 
-                <span
-                  style={{ cursor: "pointer" }}
-                  onClick={() => alert("Clicou em Home!")}
-                >
+                <Link to="/" style={{ cursor: "pointer" }}>
                   Home
-                </span>
+                </Link>
+                <Link to="/profile">Produto</Link>
 
-                <span onClick={() => alert("Clicou em Produtos!")}>
-                  Produtos
-                </span>
                 <span onClick={() => alert("Clicou em Sobre!")}>Sobre</span>
                 <span onClick={() => alert("Clicou em Contatos!")}>
                   Contatos

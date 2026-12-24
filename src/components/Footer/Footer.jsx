@@ -25,7 +25,11 @@ function Footer() {
     <>
       <Container>
         <h4>
-          <span>Desenvolvido por Gustavo Sohne - 2026</span>
+          <span>
+            Desenvolvido por
+            <br />
+            Gustavo Sohne - 2026
+          </span>
         </h4>
       </Container>
     </>
